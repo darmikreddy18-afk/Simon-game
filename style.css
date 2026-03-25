@@ -1,0 +1,52 @@
+/* body {
+  font-family: Arial;
+}
+
+#mainImg {
+  width: 35%;
+}
+
+.box {
+  border: 0.25px solid black;
+  background-color: lightgray;
+  width: 200px;
+  padding: 1rem;
+}
+
+.boxLink {
+  text-decoration: none;
+}
+
+.oldImg {
+  height: 200px;
+  width: 200px;
+  margin-right: 1rem;
+}
+
+#description {
+  background-color: antiquewhite;
+} */
+ .simon{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+ }
+ .boxes{
+
+  width: 500px;
+  height: 500px;
+  display: flex;
+  flex-wrap: wrap;
+  flex-direction: row;
+  justify-content: space-between;
+
+ }
+ button{
+  opacity: 0.6;
+  height: 45%;
+  width: 45%;
+  border-radius: 40px;
+  border: 5px solid black;
+ }
+ 
+
