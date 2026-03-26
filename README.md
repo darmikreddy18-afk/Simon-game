@@ -7,7 +7,7 @@ Test your memory by repeating the sequence of colors as the levels increase!
 
 ## 🚀 Live Demo
 
-🔗 https://yourusername.github.io/repository-name/
+🔗 https://darmikreddy18-afk.github.io/Simon-game/
 
 ---
 
